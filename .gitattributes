@@ -1,0 +1,2 @@
+# 强制 LF 换行,保证跨平台协作一致
+* text=auto eol=lf

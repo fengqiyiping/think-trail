@@ -1,0 +1,21 @@
+# 讨论数据（运行时生成,不入库）
+讨论/
+discussions/
+
+# 产出文件（收线时生成,属私人内容）
+产出.md
+output.md
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
+tmp/
